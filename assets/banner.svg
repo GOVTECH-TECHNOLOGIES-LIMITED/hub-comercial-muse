@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Hub Comercial — GovTech">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#04182E"/><stop offset=".55" stop-color="#092E5C"/><stop offset="1" stop-color="#063B2E"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2DD4BF"/><stop offset="1" stop-color="#7CF2A4"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="320" rx="28" fill="url(#bg)"/>
+  <circle cx="1030" cy="40" r="180" fill="#2DD4BF" opacity=".14"/>
+  <circle cx="1120" cy="300" r="150" fill="#7CF2A4" opacity=".12"/>
+  <g font-family="Inter, Arial, sans-serif">
+    <text x="64" y="82" font-size="24" letter-spacing="6" fill="#7CF2A4" font-weight="700">GOVTECH • OPEN SOURCE</text>
+    <text x="60" y="160" font-size="72" fill="#FFFFFF" font-weight="800">Hub Comercial</text>
+    <text x="64" y="212" font-size="30" fill="#D7E7FF">Time de captação e vendas para o seu Muse</text>
+    <rect x="64" y="242" width="430" height="8" rx="4" fill="url(#accent)"/>
+    <text x="64" y="290" font-size="22" fill="#B9D2F2">Julgar → preparar → testar → medir → decidir</text>
+  </g>
+  <g transform="translate(900 105)">
+    <rect width="190" height="120" rx="22" fill="#FFFFFF" opacity=".10" stroke="#7CF2A4" stroke-opacity=".55"/>
+    <path d="M38 82 L72 52 L98 66 L140 28" fill="none" stroke="#7CF2A4" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="140" cy="28" r="10" fill="#2DD4BF"/>
+  </g>
+</svg>

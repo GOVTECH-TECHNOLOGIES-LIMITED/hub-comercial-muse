@@ -24,6 +24,20 @@ Um método prático para transformar um assistente de IA em um **time de captaç
 
 ---
 
+## ▶️ Vídeo: instalação e configuração em 57 segundos
+
+<p align="center">
+  <a href="assets/hub-comercial-demo.mp4">
+    <img src="assets/hub-comercial-demo-poster.jpg" alt="Assista ao vídeo demonstrativo do Hub Comercial — instalação e configuração no Muse" width="100%">
+  </a>
+</p>
+
+<p align="center">
+  <strong><a href="assets/hub-comercial-demo.mp4">▶ Clique para assistir ao vídeo demonstrativo (MP4, narrado em pt-BR)</a></strong>
+</p>
+
+> ⭐ **Clique e dê uma estrela no repositório.** Com **100 estrelas**, lançamos mais ferramentas GovTech para Muse. Sem dados, sem chaves: só método aberto.
+
 ## 🧭 Como funciona
 
 ```mermaid
@@ -99,7 +113,9 @@ hub-comercial/
 ├── CHANGELOG.md
 ├── LICENSE
 ├── assets/
-│   └── banner.svg
+│   ├── banner.svg
+│   ├── hub-comercial-demo.mp4
+│   └── hub-comercial-demo-poster.jpg
 └── hub-comercial/
     ├── SKILL.md
     ├── examples/
@@ -119,7 +135,9 @@ hub-comercial/
 
 ## ⭐ Contribua e dê uma estrela
 
-Se este método ajudou sua operação, **dê uma estrela no repositório** e compartilhe com quem vende com IA. Sugestões via issues/pull requests são bem-vindas — sem dados pessoais, leads, chaves ou números de operações reais, só método e exemplos genéricos.
+**Clique e dê uma estrela no repositório.** Com **100 estrelas**, lançamos mais ferramentas GovTech para Muse.
+
+Se este método ajudou sua operação, compartilhe com quem vende com IA. Sugestões via issues/pull requests são bem-vindas — sem dados pessoais, leads, chaves ou números de operações reais, só método e exemplos genéricos.
 
 ## 📄 Licença
 

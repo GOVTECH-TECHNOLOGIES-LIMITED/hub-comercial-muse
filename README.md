@@ -27,13 +27,17 @@ Um método prático para transformar um assistente de IA em um **time de captaç
 ## ▶️ Vídeo: instalação e configuração em 57 segundos
 
 <p align="center">
-  <a href="assets/hub-comercial-demo.mp4">
+ 
+
+https://github.com/user-attachments/assets/6983fd3e-e6f1-4927-9bb4-afc73c8bc534
+
+ <a href="https://github.com/GOVTECH-TECHNOLOGIES-LIMITED/hub-comercial-muse/raw/refs/heads/main/assets/hub-comercial-demo.mp4">
     <img src="assets/hub-comercial-demo-poster.jpg" alt="Assista ao vídeo demonstrativo do Hub Comercial — instalação e configuração no Muse" width="100%">
   </a>
 </p>
 
 <p align="center">
-  <strong><a href="assets/hub-comercial-demo.mp4">▶ Clique para assistir ao vídeo demonstrativo (MP4, narrado em pt-BR)</a></strong>
+  <strong><a href="https://github.com/GOVTECH-TECHNOLOGIES-LIMITED/hub-comercial-muse/raw/refs/heads/main/assets/hub-comercial-demo.mp4">▶ Clique para assistir ao vídeo demonstrativo (MP4, narrado em pt-BR)</a></strong>
 </p>
 
 > ⭐ **Clique e dê uma estrela no repositório.** Com **100 estrelas**, lançamos mais ferramentas GovTech para Muse. Sem dados, sem chaves: só método aberto.

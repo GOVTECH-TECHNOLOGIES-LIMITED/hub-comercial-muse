@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img alt="Versão" src="https://img.shields.io/badge/vers%C3%A3o-1.0.1-092E5C?style=for-the-badge">
+  <img alt="Versão" src="https://img.shields.io/badge/vers%C3%A3o-1.1.0-092E5C?style=for-the-badge">
   <img alt="Licença MIT" src="https://img.shields.io/badge/licen%C3%A7a-MIT-0F7A4D?style=for-the-badge">
   <img alt="Muse Skill" src="https://img.shields.io/badge/Muse%20Code-skill-2DD4BF?style=for-the-badge&labelColor=04182E">
   <img alt="Sem dados pessoais" src="https://img.shields.io/badge/dados%20pessoais-nenhum-7CF2A4?style=for-the-badge&labelColor=063B2E">
@@ -11,7 +11,7 @@
 
 # Hub Comercial — Skill para Muse
 
-Um método prático para transformar um assistente de IA em um **time de captação e vendas**: você cadastra um produto, a skill julga se vale a pena vender, monta o funil de preparação, mostra o plano antes de executar e acompanha leads, follow-up e receita conciliada — com orçamento pago aprovado ou só no orgânico.
+Um método prático para transformar um assistente de IA em um **time de captação e vendas**: você cola o link de um produto, o Hub lê a página, cadastra, julga se vale a pena vender e monta o plano. Ao clicar em **Executar plano**, o agente responde no chat com etapas, ordem e limites, trabalha em várias frentes com relatórios e acompanha leads, follow-up e receita conciliada — com orçamento pago aprovado ou só no orgânico.
 
 > Não é um painel de estatísticas. É um fluxo de decisão: **julgar → preparar → testar controlado → medir → decidir com número.**
 
@@ -27,23 +27,27 @@ Um método prático para transformar um assistente de IA em um **time de captaç
 ## ▶️ Vídeo: instalação e configuração em 57 segundos
 
 <p align="center">
- 
+  <a href="assets/hub-comercial-demo.mp4">
+    <img src="assets/hub-comercial-demo-poster.jpg" alt="Assista ao vídeo demonstrativo do Hub Comercial — instalação e configuração no Muse" width="100%">
+  </a>
+</p>
 
-https://github.com/user-attachments/assets/6983fd3e-e6f1-4927-9bb4-afc73c8bc534
+<p align="center">
+  <strong><a href="assets/hub-comercial-demo.mp4">▶ Clique para assistir ao vídeo demonstrativo (MP4, narrado em pt-BR)</a></strong>
+</p>
 
- >  ⭐ **Clique e dê uma estrela no repositório.** Com **100 estrelas**, lançamos mais ferramentas GovTech para Muse. Sem dados, sem chaves: só método aberto.
-> 
+> ⭐ **Clique e dê uma estrela no repositório.** Com **100 estrelas**, lançamos mais ferramentas GovTech para Muse. Sem dados, sem chaves: só método aberto.
 
 ## 🧭 Como funciona
 
 ```mermaid
 flowchart LR
-    A["📦 Cadastrar produto"] --> B{"⚖️ Vale a pena vender?"}
+    A["🔗 Colar link do produto<br/>cadastro automático"] --> B{"⚖️ Vale a pena vender?"}
     B -->|"Não vale agora"| C["🔧 Ajustar oferta, prova,<br/>checkout ou margem"]
     C --> B
     B -->|"Vale / vale com ajustes"| D["🛠️ Preparar funil<br/>oferta • criativo • e-mail • follow-up"]
     D --> E["👀 Plano mostrado<br/>ao dono"]
-    E -->|"Aprovado"| F["🚀 Teste controlado<br/>orgânico ou pago com teto"]
+    E -->|"Aprovado"| F["🚀 Executar plano<br/>feedback • progresso • retry"]
     E -->|"Ajustar / cortar"| D
     F --> G["📈 Medir<br/>leads • CPL • checkout • venda conciliada"]
     G --> H{"💰 Decidir com número"}
@@ -70,7 +74,12 @@ flowchart LR
 
 | Capacidade | Resultado |
 |---|---|
+| 🔗 **Cadastra pelo link** | Lê a página, extrai oferta/preço/prova/CTA e atualiza sem duplicar |
 | ⚖️ **Julga o produto** | Nota de prontidão, riscos e contas de equilíbrio antes de gastar |
+| ▶️ **Executa com feedback** | Clique responde na hora; progresso, erro e tentar novamente ficam visíveis |
+| 🤖 **Várias frentes** | Agentes separados para isca, prova, oferta, captação e CRM, com relatórios |
+| 🗂️ **CRM por SKU** | Segmentos, score, follow-up datado, pagamento pendente e renovação |
+| 🔄 **Coleta dinâmica** | Atualização programada/ao abrir/manual, com idade e estado de cada fonte |
 | 🛠️ **Monta o funil** | Oferta, página, criativo, e-mail, direct/automação, follow-up e medição |
 | 🎯 **Opera canais** | Pago dentro de teto aprovado; sem teto, só orgânico |
 | 👥 **Acompanha leads** | Captado → acesso → teste → checkout → cliente, com follow-up datado |
@@ -80,7 +89,8 @@ flowchart LR
 ## 🚫 O que ela não faz
 
 - Não gasta mídia, não publica e não envia em massa sem aprovação da peça exata.
-- Não promete automação, desconto ou resultado sem prova.
+- Não promete automação externa sem conector conectado, permissão válida e teste na peça/sistema exato. Conectores, limites e permissões variam por conta e plano.
+- Não promete desconto ou resultado sem prova.
 - Não inventa número onde a fonte está parcial.
 - Não traz dados de ninguém: é só o método. Seus produtos, leads e números ficam na sua operação.
 
@@ -93,8 +103,8 @@ flowchart LR
    Instale a skill Hub Comercial e crie meu espaço Hub Comercial.
    ```
 
-3. Cadastre o primeiro produto: nome, problema, público, preço, checkout, prova e custo de entrega.
-4. Peça o julgamento de prontidão e o plano. Aprove antes de qualquer gasto ou publicação.
+3. Cole o link da página do produto. O Hub lê, cadastra, julga e gera o plano; use **Atualizar pelo link** para reler sem duplicar.
+4. Clique em **Executar plano** e confira no chat etapas, ordem, limites de aprovação/gasto e progresso. Aprove antes de qualquer gasto, publicação ou envio externo.
 
 📘 Passo a passo completo: [`GUIA_CONFIGURACAO.md`](GUIA_CONFIGURACAO.md) · [`INSTALACAO.md`](INSTALACAO.md) · Exemplo: [`exemplo-produto-generico.md`](hub-comercial/examples/exemplo-produto-generico.md)
 
@@ -117,6 +127,7 @@ hub-comercial/
     ├── examples/
     │   └── exemplo-produto-generico.md
     └── references/
+        ├── automacoes-e-execucao.md
         └── metricas-e-status.md
 ```
 
@@ -128,6 +139,8 @@ hub-comercial/
 4. Mostrar a peça exata e pedir aprovação antes de publicar, gastar ou enviar em massa.
 5. Número sem fonte é marcado como parcial — nunca inventado.
 6. Segredos nunca no chat nem no repositório; só fluxos seguros de conexão.
+7. Automação só é prometida depois de conectada e testada; falha aparece com motivo e retry, nunca some em silêncio.
+8. Alertas destacam follow-up vencido, pagamento pendente, fonte desatualizada, orçamento e risco de qualidade da lista.
 
 ## ⭐ Contribua e dê uma estrela
 

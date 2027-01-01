@@ -3,7 +3,7 @@
 ## Pré-requisitos
 
 - Uma conta no Muse (muse.ai ou app).
-- Nenhuma ferramenta paga é exigida para começar: o fluxo funciona no orgânico e com os recursos que você já tiver conectados (e-mail, redes sociais, planilha/CRM). Conecte só o que for usar, um de cada vez, conferindo custo/plano antes.
+- Nenhuma ferramenta paga é exigida para começar: o fluxo funciona no orgânico e com os recursos que você já tiver conectados (e-mail, redes sociais, planilha/CRM). Conecte só o que for usar, um de cada vez, conferindo custo/plano antes. Conectores, permissões e limites variam por conta/plano; automação externa só deve ser prometida depois de conectada e testada.
 
 ## Passo a passo
 
@@ -25,31 +25,33 @@ No chat com seu Muse, diga:
 
 O Muse deve confirmar a skill, criar o espaço/página do Hub e mostrar onde você encontra tudo depois.
 
-### 3. Cadastre o primeiro produto
+### 3. Cadastre o primeiro produto pelo link
 
-Informe, sem inventar o que não souber:
+Cole o link da página do produto no Hub e clique em **Ler link e criar plano**. O Hub lê a página, cadastra nome, oferta, público, preço, prova e CTA quando estiverem disponíveis, julga a prontidão e gera o plano.
 
-- Nome do produto/serviço
-- Problema que resolve e para quem
-- Preço e link de checkout (se já existir)
-- Prova disponível (depoimento, número verificável, demonstração)
-- Custo de entrega por venda
-- Orçamento máximo de teste — ou “só orgânico”
+- Se a página não abrir ou faltar dado essencial, o Hub deve registrar a falha e pedir só o complemento necessário.
+- Para atualizar depois, use **Atualizar pelo link**: o mesmo produto é relido e atualizado sem duplicar.
+- Informe também custo de entrega, margem e orçamento máximo de teste — ou “só orgânico” — quando a página não trouxer essas informações.
 
-### 4. Julgamento e plano
+### 4. Julgamento, plano e execução
 
-Peça: **“Julgue se vale a pena vender e monte o plano.”**
+Você recebe nota de prontidão, riscos, contas de equilíbrio e um plano de preparação/captação/follow-up/medição.
 
-Você recebe nota de prontidão, riscos, contas de equilíbrio e um plano de preparação/captação/follow-up/medição. Nada é publicado, gasto ou enviado antes da sua aprovação da peça exata.
+Ao clicar em **Executar plano**, o Hub deve responder imediatamente, registrar a tentativa, mostrar etapas/progresso e acionar o agente. O agente responde no chat com o plano, a ordem das etapas e os limites de aprovação/gasto, podendo dividir o trabalho em frentes com relatórios. Se algo falhar, o erro aparece com botão de tentar novamente.
+
+Nada é publicado, gasto ou enviado externamente antes da sua aprovação da peça/ação exata.
 
 ### 5. Execute dentro das aprovações
 
 - Orgânico primeiro, ou teste pago pequeno dentro do teto que você aprovou.
 - Cada peça (post, e-mail, anúncio) é mostrada antes de ir ao ar.
-- Leads entram com status e data de follow-up; venda só conta quando recebida e conciliada.
+- Leads entram no CRM por SKU, com score, segmento, status e data de follow-up.
+- Pagamento pendente, renovação, follow-up vencido e fonte desatualizada geram alerta.
+- Venda só conta quando recebida e conciliada.
 
 ### 6. Rotina
 
+- **Coleta dinâmica**: programe a atualização, atualize ao abrir se a fonte estiver antiga e use o botão manual quando precisar; confira sempre a idade de cada fonte.
 - **Diário**: conferir leads novos, follow-ups vencidos, gasto contra o teto.
 - **Semanal**: fechar números (gasto, leads, CPL, testes, vendas conciliadas), cortar o que não gira e definir a próxima ação.
 

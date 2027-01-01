@@ -2,6 +2,26 @@
 
 Todas as mudanças relevantes deste pacote são registradas aqui. Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/); versionamento semântico.
 
+## [1.1.0] — 2027-01-01
+
+### Adicionado
+
+- Cadastro automático de produto pelo link da página, com leitura de oferta, preço, prova e CTA.
+- Botão **Atualizar pelo link** para reler a página, refazer julgamento/plano e atualizar o mesmo produto sem duplicar.
+- **Executar plano** com resposta imediata ao clique, registro da tentativa, etapas em execução, barra de progresso, erro visível e botão de tentar novamente/reativar agente.
+- Agente acionado pelo Hub respondendo no chat com plano, ordem das etapas, limites de aprovação/gasto e progresso até o resultado.
+- Execução em várias frentes com relatórios separados: isca, prova/números, oferta/venda, captação e CRM/fechamento.
+- CRM por SKU com segmentos dinâmicos, score, follow-up datado, pagamento pendente, renovações e motivo de perda.
+- Coleta dinâmica programada, ao abrir quando a fonte estiver antiga e por atualização manual, sempre mostrando idade/estado da fonte.
+- Alertas de follow-up vencido, pagamento pendente, orçamento, qualidade de lista e fonte parcial/desatualizada.
+
+### Segurança e limites
+
+- Gates explícitos: publicar, enviar externamente ou gastar exige aprovação da peça/ação exata e orçamento aprovado.
+- Receita só conta recebida e conciliada.
+- Automação externa não é prometida sem conector conectado, permissão válida e teste; conectores e limites variam por conta/plano.
+- Pacote continua limpo: nenhum dado privado, lead, chave, número ou operação real incluído.
+
 ## [1.0.1] — 2027-01-01
 
 ### Adicionado
@@ -29,9 +49,8 @@ Todas as mudanças relevantes deste pacote são registradas aqui. Formato basead
 - `CHECKLIST.md` — preparação, lançamento, rotina diária, fechamento semanal e regras inegociáveis.
 - `hub-comercial/examples/exemplo-produto-generico.md` — exemplo fictício completo, do cadastro ao fechamento.
 - `hub-comercial/references/metricas-e-status.md` — definições de métricas e status de lead.
-- `LICENSE` — MIT (sugerida; o mantenedor pode trocar antes de publicar).
+- `LICENSE` — MIT.
 
 ### Notas
 
 - Pacote limpo: nenhum dado pessoal, lead, chave ou número de operação real. Só método e exemplo genérico.
-- Publicação em repositório externo depende de aprovação do mantenedor.
